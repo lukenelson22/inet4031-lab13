@@ -77,4 +77,4 @@ kubectl apply -f k8s/
 
 # Accessing the Kubernetes Application
 
-http://<VM-IP>:30080
+http://192.168.56.102:30080
